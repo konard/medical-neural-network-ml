@@ -7,7 +7,7 @@ ansible-core==2.22.0
     #   -r infra-requirements.in
     #   ansible-compat
     #   ansible-lint
-ansible-lint==26.11.0
+ansible-lint==26.11.1
     # via -r infra-requirements.in
 attrs==26.1.0
     # via
@@ -43,7 +43,7 @@ markupsafe==3.0.4
     # via jinja2
 mypy-extensions==1.2.0
     # via black
-packaging==26.3
+packaging==26.4
     # via
     #   ansible-compat
     #   ansible-core
