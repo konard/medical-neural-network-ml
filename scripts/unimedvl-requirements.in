@@ -45,23 +45,23 @@
 # pinned here neither could ever move. They are named without a version: the
 # lock pins them, and Dependabot's update of torch or transformers carries
 # them along (experiments/issue21_dependabot_lockstep.sh).
-torch==2.15.0
+torch==2.16.0
 torchvision
 triton
-transformers==5.22.2
-accelerate==1.15.0
+transformers==5.27.1
+accelerate==1.16.0
 safetensors==0.8.0
 tokenizers
 sentencepiece==0.2.3
 pillow==13.0.0
-numpy==2.5.4
-opencv-python==5.0.0.93
+numpy==2.5.5
+opencv-python==5.1.0.95
 einops==0.8.2
 matplotlib==3.11.2
 contourpy==1.4.0
 cycler==0.12.1
-fonttools==4.68.0
+fonttools==4.69.1
 kiwisolver==1.5.1
-packaging==26.3
-pyparsing==3.3.3
+packaging==26.4
+pyparsing==3.3.4
 python-dateutil==4.0.0
